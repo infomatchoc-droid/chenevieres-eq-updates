@@ -1,7 +1,7 @@
 {
-  "version": "2.2.0",
+  "version": "2.4.0",
   "url": "https://github.com/infomatchoc-droid/chenevieres-eq-updates/releases/latest",
-  "notes": "Chènevières EQ 2.2 : nouveau look (boutons laiton, cadre, télé du preset), photo de fond, consoles Précision 82 et Quadra, Alt + clic = bande dynamique, spectre figé, presets voix parlée, hébreu, russe et ukrainien.",
-  "don": "https://www.helloasso.com/associations/chenevieres-productions/formulaires/2",
+  "notes": "Chènevières EQ 2.4 : application autonome (carte son, lecteur A/B, talkback), mesure complète (loudness, true peak, phase), bandes dynamiques plus riches, double-clic pour taper une fréquence ou une note, solo cumulable, bandes colorées, consoles Précision 82 et Quadra par bande, presets Tournage et mastering M/S, 34 langues.",
+  "don": "https://studiodeschenevieres.fr/don",
   "instagram": "https://www.instagram.com/studio_des_chenevieres/"
 }
