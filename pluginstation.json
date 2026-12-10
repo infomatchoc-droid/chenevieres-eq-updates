@@ -1,0 +1,17 @@
+{
+  "lastUpdated": "2026-11-27T12:00:00Z",
+  "plugins": [
+    {
+      "pluginStationID": "0sDbi9ODYFJzqEIc5UOL",
+      "name": "Chènevières EQ",
+      "latestVersions": {
+        "vst3": "2.4.0",
+        "au": "2.4.0",
+        "aax": "2.4.0"
+      },
+      "releaseDate": "2026-11-27",
+      "releaseNotesURL": "https://studiodeschenevieres.fr/en/versions",
+      "macOSDownloadURL": "https://github.com/infomatchoc-droid/chenevieres-eq-updates/releases/download/v2.4.0/Chenevieres-EQ-2.4.0-macOS.pkg"
+    }
+  ]
+}
